@@ -56,42 +56,42 @@
             <div class="container">
                 <h2>Status Derivados:</h2>
                 <span> Atual / Máximo </span>
-                <div class="cont-barra">
-                    <button>-5</button>
-                    <button>-</button>
+                <div class="cont-barra painel-barra">
+                    <button value="-5" class="botao-barra" data-vida>-5</button>
+                    <button value="-1" class="botao-barra" data-vida>-</button>
                     <div class="barra-vazia">
                         <span class="stat-ui"> 9 / 10 </span>
-                        <div class="barra-cheia vida">
+                        <div class="barra-cheia vida" data-max="10" data-atual="9">
                         </div>
                     </div>
-                    <button>+</button>
-                    <button>+5</button>
+                    <button value="+1" class="botao-barra" data-vida>+</button>
+                    <button value="+5" class="botao-barra" data-vida>+5</button>
                 </div>
 
                 <span> Atual / Máximo </span>
-                <div class="cont-barra">
-                    <button>-5</button>
-                    <button>-</button>
+                <div class="cont-barra painel-barra">
+                    <button value="-5" class="botao-barra" data-mana >-5</button>
+                    <button value="-1" class="botao-barra" data-mana >-</button>
                     <div class="barra-vazia">
                         <span class="stat-ui"> 9 / 10 </span>
-                        <div class="barra-cheia mana">
+                        <div class="barra-cheia mana " data-max="10" data-atual="9">
                         </div>
                     </div>
-                    <button>+</button>
-                    <button>+5</button>
+                    <button value="+1" class="botao-barra" data-mana >+</button>
+                    <button value="+5" class="botao-barra" data-mana >+5</button>
                 </div>
 
                 <span> Atual / Máximo </span>
-                <div class="cont-barra">
-                    <button>-5</button>
-                    <button>-</button>
+                <div class="cont-barra painel-barra">
+                    <button value="-5" class="botao-barra" data-inve>-5</button>
+                    <button value="-1" class="botao-barra" data-inve>-</button>
                     <div class="barra-vazia">
                         <span class="stat-ui"> 9 / 10 </span>
-                        <div class="barra-cheia inve">
+                        <div class="barra-cheia inve" data-max="10" data-atual="9">
                         </div>
                     </div>
-                    <button>+</button>
-                    <button>+5</button>
+                    <button value="+1" class="botao-barra" data-inve>+</button>
+                    <button value="+5" class="botao-barra" data-inve>+5</button>
                 </div>
                 <div class="container">
                     Caixa com Itens utilizaveis: 
@@ -106,5 +106,5 @@
             </div>
         </div>
     </body>
-    <script></script>
+    <script src="status.js"></script>
 </html>

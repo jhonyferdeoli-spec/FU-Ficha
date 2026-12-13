@@ -10,7 +10,7 @@
     </head>
     <body>
         <div>
-            Janela de Status
+            <h1>Janela de Status</h1>
             <div class="container">
                 <h2>Atributos:</h2>
                 <div class="atrib-container">
@@ -56,51 +56,55 @@
             <div class="container">
                 <h2>Status Derivados:</h2>
                 <span> Atual / Máximo </span>
-                <div class="cont-barra painel-barra">
-                    <button value="-5" class="botao-barra" data-vida>-5</button>
-                    <button value="-1" class="botao-barra" data-vida>-</button>
+                <div class="cont-barra">
+                    <button value="-5" class="botao-barra" data-alvo="vida">-5</button>
+                    <button value="-1" class="botao-barra" data-alvo="vida">-</button>
                     <div class="barra-vazia">
-                        <span class="stat-ui"> 9 / 10 </span>
-                        <div class="barra-cheia vida" data-max="10" data-atual="9">
+                        <span id="vida-stat-ui" class="stat-ui"> 9 / 10 </span>
+                        <div id="vida" class="barra-cheia vida" data-max="10" data-atual="9">
                         </div>
                     </div>
-                    <button value="+1" class="botao-barra" data-vida>+</button>
-                    <button value="+5" class="botao-barra" data-vida>+5</button>
+                    <button value="+1" class="botao-barra" data-alvo="vida">+</button>
+                    <button value="+5" class="botao-barra" data-alvo="vida">+5</button>
                 </div>
 
                 <span> Atual / Máximo </span>
-                <div class="cont-barra painel-barra">
-                    <button value="-5" class="botao-barra" data-mana >-5</button>
-                    <button value="-1" class="botao-barra" data-mana >-</button>
+                <div class="cont-barra">
+                    <button value="-5" class="botao-barra" data-alvo="mana">-5</button>
+                    <button value="-1" class="botao-barra" data-alvo="mana">-</button>
                     <div class="barra-vazia">
-                        <span class="stat-ui"> 9 / 10 </span>
-                        <div class="barra-cheia mana " data-max="10" data-atual="9">
+                        <span id="mana-stat-ui" class="stat-ui"> 9 / 10 </span>
+                        <div id="mana" class="barra-cheia mana " data-max="10" data-atual="9">
                         </div>
                     </div>
-                    <button value="+1" class="botao-barra" data-mana >+</button>
-                    <button value="+5" class="botao-barra" data-mana >+5</button>
+                    <button value="+1" class="botao-barra" data-alvo="mana">+</button>
+                    <button value="+5" class="botao-barra" data-alvo="mana">+5</button>
                 </div>
 
                 <span> Atual / Máximo </span>
-                <div class="cont-barra painel-barra">
-                    <button value="-5" class="botao-barra" data-inve>-5</button>
-                    <button value="-1" class="botao-barra" data-inve>-</button>
+                <div class="cont-barra">
+                    <button value="-5" class="botao-barra" data-alvo="inve">-5</button>
+                    <button value="-1" class="botao-barra" data-alvo="inve">-</button>
                     <div class="barra-vazia">
-                        <span class="stat-ui"> 9 / 10 </span>
-                        <div class="barra-cheia inve" data-max="10" data-atual="9">
+                        <span id="inve-stat-ui" class="stat-ui"> 9 / 10 </span>
+                        <div id="inve" class="barra-cheia inve" data-max="10" data-atual="9">
                         </div>
                     </div>
-                    <button value="+1" class="botao-barra" data-inve>+</button>
-                    <button value="+5" class="botao-barra" data-inve>+5</button>
+                    <button value="+1" class="botao-barra" data-alvo="inve">+</button>
+                    <button value="+5" class="botao-barra" data-alvo="inve">+5</button>
                 </div>
-                <div class="container">
+                <div class="cont-inventario">
                     Caixa com Itens utilizaveis: 
-                    <button>Remedio 3 IP : Cura 50 Pvs</button>
-                    <button>Elixir 3 IP : Cura 50 Manas</button>
-                    <button>Tônico 2 IP : Cura uma Condição</button>
+                    <menu>
+                        <li><button value="-3" class="botao-barra" data-alvo="inve">Remedio 3 IP : Cura 50 Pvs</button></li>
+                        <li><button value="-3" class="botao-barra" data-alvo="inve">Elixir 3 IP : Cura 50 Manas</button></li>
+                        <li><button value="-2" class="botao-barra" data-alvo="inve">Tônico 2 IP : Cura uma Condição</button></li>
+                    </menu>
                 </div>
-                Defesa: Valor
-                Defesa Mágica: Valor
+                <div>
+                    <span>Defesa</span>
+                    <span>Defesa Mágica</span>
+                </div>
 
                 Pontos de Fabula.
             </div>

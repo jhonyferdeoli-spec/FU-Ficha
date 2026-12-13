@@ -24,6 +24,7 @@
     background: var(--cor-barra);
     border-radius: 10px;
     height: 100%;
+    transition: width 0.65s;
 }
 
 .inve{
@@ -41,6 +42,7 @@
 .stat-ui{
     align-items: center;
     display: flex;
+    font-weight: bold;
     inset: 0;
     justify-content: center;
     position: absolute; 
